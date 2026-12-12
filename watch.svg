@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title">
+  <title id="title">Wristwatch illustration</title>
+  <rect width="320" height="320" rx="24" fill="#eef2f7"/>
+  <path d="M126 26h68l16 76H110zM110 218h100l-16 76h-68z" fill="#334155"/>
+  <rect x="76" y="82" width="168" height="156" rx="34" fill="#1e293b"/>
+  <rect x="91" y="97" width="138" height="126" rx="25" fill="#f8fafc"/>
+  <circle cx="160" cy="160" r="52" fill="#dbeafe" stroke="#2563eb" stroke-width="5"/>
+  <path d="M160 121v41l27 17" fill="none" stroke="#0f172a" stroke-linecap="round" stroke-width="7"/>
+  <circle cx="160" cy="160" r="6" fill="#0f172a"/>
+</svg>
