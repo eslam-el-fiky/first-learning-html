@@ -11,6 +11,9 @@ export function createApp({ messageStore, products = catalog, corsOrigin = '*' }
   app.get('/health', (_request, response) => {
     response.json({ status: 'ok' });
   });
+  app.get('/api/health', (_request, response) => {
+    response.json({ status: 'ok' });
+  });
 
   app.get('/api/products', (_request, response) => {
     response.json({ products });
