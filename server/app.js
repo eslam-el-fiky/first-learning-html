@@ -8,6 +8,10 @@ export function createApp({ messageStore, products = catalog, corsOrigin = '*' }
   app.use(cors({ origin: corsOrigin }));
   app.use(express.json({ limit: '10kb' }));
 
+  app.get('/health', (_request, response) => {
+    response.json({ status: 'ok' });
+  });
+
   app.get('/api/products', (_request, response) => {
     response.json({ products });
   });

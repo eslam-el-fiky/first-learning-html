@@ -52,9 +52,9 @@ database credentials to the static frontend or commit a real `.env` file.
 ## Render API deployment
 
 Create a Render Blueprint from `render.yaml` to deploy only the Express API;
-the frontend remains a separate Vercel site. Render prompts for `MONGODB_URI`
-configure its value in Render, not in the file. No dedicated health endpoint
-is defined.
+the frontend remains a separate Vercel site. Render prompts for `MONGODB_URI`;
+configure its value in Render, not in the file. The API health check is
+available at `/health`.
 
 The original HTML pages can still be opened directly for learning purposes;
 the API-backed product and contact pages require the Vite dev server or a

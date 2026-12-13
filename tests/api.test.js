@@ -15,6 +15,13 @@ describe('Watch Store API', () => {
 
   after(() => savedMessages.splice(0));
 
+  it('returns a healthy status for deployment checks', async () => {
+    const response = await request(app).get('/health');
+
+    assert.equal(response.status, 200);
+    assert.deepEqual(response.body, { status: 'ok' });
+  });
+
   it('returns the product catalog', async () => {
     const response = await request(app).get('/api/products');
 
