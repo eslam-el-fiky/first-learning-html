@@ -1,49 +1,39 @@
 <!DOCTYPE html>
-    <html>
-      <head>
-            <title>Contact</title>
-     </head>
-     <body bgcolor="#f4f4f4">
-            <table width="100%" bgcolor="#1f2937">
-                <tr>
-                    <td><h1 style="color:white;">Watch Store</h1></td>
-                </tr>
-        </table>
-        <table width="100%" bgcolor="#374151">
-                 <tr>
-                 <td>
-                    <a href="index.html" style="color:white;">Home</a> |
-                    <a href="products.html" style="color:white;">Products</a>
-                </td>
-                </tr>
-        </table>
-        <br>
-        <br>
-        <center>
-            <h2>Contact Us</h2>
-            <table bgcolor="white" width="40%" cellpadding="10">
-                <tr>
-                  <td>Name:</td>
-                  <td><input type="text"></td>
-                </tr>
-                <tr>
-                 <td>Email:</td>
-                 <td><input type="email"></td>
-                </tr>
-                <tr>
-                  <td>Message:</td>
-                  <td><textarea rows="4" cols="25"></textarea></td>
-                </tr>
-                <tr>
-                    <td></td>
-                <td><button>Send Message</button></td>
-                </tr>
-            </table>
-             <br><br>
-             <h3>Store Information</h3>
-             <p>Email: contact@example.com</p>
-             <p>Location: Cairo, Egypt</p>
-        </center>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Watch Store</title>
+    <link rel="stylesheet" href="styles/watch-store.css">
+    <script type="module" src="src/contact.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Watch Store</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="products.html">Products</a> |
+            <a href="Contact.html" aria-current="page">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" maxlength="100" autocomplete="name" required>
 
-     </body>
-  </html>
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" maxlength="254" autocomplete="email" required>
+
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" maxlength="2000" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="contact-status" role="status" aria-live="polite"></p>
+        <h3>Store Information</h3>
+        <p>Email: contact@example.com</p>
+        <p>Location: Cairo, Egypt</p>
+    </main>
+</body>
+</html>

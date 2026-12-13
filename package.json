@@ -1,0 +1,25 @@
+{
+  "name": "first-learning-html-watch-store-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm:server:dev\" \"npm:client:dev\"",
+    "server:dev": "node --watch server.js",
+    "client:dev": "vite --host 0.0.0.0",
+    "start": "node server.js",
+    "build": "vite build",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^9.13.4"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "supertest": "^7.0.0",
+    "vite": "^6.0.7"
+  }
+}

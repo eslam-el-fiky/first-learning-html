@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Products | Watch Store</title>
+    <link rel="stylesheet" href="styles/watch-store.css">
+    <script type="module" src="src/products.js"></script>
 </head>
 <body>
     <header>
@@ -16,19 +18,8 @@
     </header>
     <main>
         <h2>Watch Collection</h2>
-        <article>
-            <img src="watch.svg" width="240" alt="Illustration of a wristwatch">
-            <h3>Classic Watch</h3>
-            <p>A timeless design for everyday wear.</p>
-        </article>
-        <article>
-            <h3>Modern Watch</h3>
-            <p>A clean, contemporary style for any occasion.</p>
-        </article>
-        <article>
-            <h3>Sport Watch</h3>
-            <p>A practical choice for an active day.</p>
-        </article>
+        <p id="product-status" role="status" aria-live="polite">Loading watches…</p>
+        <section id="product-list" aria-label="Available watches"></section>
     </main>
 </body>
 </html>
